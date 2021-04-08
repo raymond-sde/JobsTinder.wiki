@@ -1,7 +1,5 @@
 Welcome to the JobsTinder wiki!
 
-Text component allows us to 
-
 Swipe right to save job
 Swipe left to not save the job
 Saved jobs
